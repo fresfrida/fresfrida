@@ -1,5 +1,5 @@
 <a href="https://www.linkedin.com/in/fresfrida">
-  <img width="1366" height="580" alt="Welcome to my Git - please enjoy your stay and connect on LinkedIn" src="/header.jpeg" />
+  <img width="1366" height="580" alt="Welcome to my Git - please enjoy your stay and connect on LinkedIn" src="/headergit.jpeg" />
 </a>
 
 ## My Projects
