@@ -2,7 +2,7 @@
   <img width="1366" height="580" alt="Welcome to my Git - please enjoy your stay and connect on LinkedIn" src="/header.jpeg" />
 </a>
 
-## My Hackathon Portfolio
+## My Projects
 
 ### [JagaOS](https://github.com/fresfrida/jagaos)
 
@@ -11,9 +11,5 @@ A Show Me Your Agents 2026 finalist project exploring AI record keeping for Sing
 ### [3goods](https://github.com/fresfrida/data-4-life)
 
 A donation coordination platform by our two-person team for Data for Life 2026.
-
-### Collective Good _(Repository to come)_
-
-A four-person VibeForGood 2026 finalist project exploring how volunteer supply could meet real service gaps.
 
 
